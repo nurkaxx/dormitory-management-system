@@ -24,3 +24,37 @@
 - [Activity: өтінім беру](docs/analysis/activity-submit-application.png)
 - [Sequence: өтінім беру](docs/analysis/sequence-submit-application.png)
 - Диаграммалар «Өтінім беру» сценарийін сипаттайды.
+
+- ## Пайдаланушылар
+
+| Пайдаланушы | Рөлі |
+|---|---|
+| Пациент | Тіркеледі, дәрігерге жазылады, медициналық қорытындыны көреді |
+| Дәрігер | Қабылдау тізімін көреді, диагноз бен рецепт жазады |
+| Әкімші | Дәрігерлерді тіркейді, жазылуларды растайды немесе қабылдамайды |
+
+## Құжаттама
+
+| Құжат | Файл |
+|---|---|
+| DFD: контекстік диаграмма | [PNG](docs/analysis/dfd-context.png), [drawio](docs/analysis/dfd-context.drawio) |
+| DFD: 0 деңгей | [PNG](docs/analysis/dfd-level0.png), [drawio](docs/analysis/dfd-level0.drawio) |
+| DFD: 1 деңгей (3.0 Қабылдауға жазу) | [PNG](docs/analysis/dfd-level1.png), [drawio](docs/analysis/dfd-level1.drawio) |
+| ERD | [PNG](docs/database/erd.png), [drawio](docs/database/erd.drawio) |
+| SQL схемасы, деректер, сұраныстар | [schema.sql](docs/database/schema.sql) |
+| Сұраныс нәтижелері | [query-results.png](docs/database/query-results.png) |
+
+## Модельдер арасындағы сәйкестік
+
+| DFD сыртқы объектісі | README пайдаланушысы |
+|---|---|
+| Пациент | Пациент |
+| Дәрігер | Дәрігер |
+| Әкімші | Әкімші |
+
+| DFD қоймасы | ERD кестесі | schema.sql кестесі |
+|---|---|---|
+| D1 | patients | patients |
+| D2 | doctors | doctors |
+| D3 | appointments | appointments |
+| D4 | medical_records | medical_records |
